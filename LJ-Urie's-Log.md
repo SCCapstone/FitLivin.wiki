@@ -1,0 +1,1 @@
+WEEK 1 (Sep. 7th) - Met with group to discuss the initiation of our project and the route we are planning on heading 
