@@ -1,7 +1,10 @@
 Week 2: 
 
-(9/4/2015)
+(9/8/2015)
 I gathered with my group members and discussed more basic information about our application. The discussion included application functionality and target audience. Began consolidating information to edit into an organized plan. 
+
+(9/5/2015)
+Installed Android Studio. 
 
 Week 1: 
 
