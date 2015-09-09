@@ -1,4 +1,5 @@
 Week 2: 
+
 (9/8/2015)
 I gathered with my group members and discussed more basic information about our application. The discussion included application functionality and target audience. Began consolidating information to edit into an organized plan. Created Persona for Jess Cashews and proofread other two personas. 
 
