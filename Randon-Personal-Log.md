@@ -1,3 +1,6 @@
+September 11th - Week 3
+
+I assisted integrated GitHub with android studio so we could begin working on the code. I helped with the project description and submitted a persona.
 
 September 4th - Week 2
 
