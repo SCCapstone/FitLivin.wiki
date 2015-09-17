@@ -1,3 +1,7 @@
+Week 3: 9/16/15
+
+Met with group to prepare for our first meeting with the professor. Made sure we are on the same page with many ideas that we hope to implement for the project. 
+
 Week 2: 9/8/15
 
 Met with group to discuss target audience and the application's basic functions. Decided on Android Studio as our platform for production. Going to work on downloading Android Studio and begin watching tutorials on how it works.
