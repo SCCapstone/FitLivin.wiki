@@ -1,6 +1,5 @@
 ### Personas
-* [Don Sanders](
-jjjjjjjjjjjjj)
+* [Don Sanders](Don Sanders Persona)
 
 * [second link]()
 
