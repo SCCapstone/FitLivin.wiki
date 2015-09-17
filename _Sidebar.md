@@ -7,12 +7,12 @@
 
 ### Logs
 
-* [Randon Log] ()
+* [Randon Log] (Randon Log)
 
-* [LJ Log] ()
+* [LJ Log] (LJ Log)
 
-* [Ben Log] ()
+* [Ben Log] (Ben Log)
 
-* [Jesse Log] ()
+* [Jesse Log] (Jesse Log)
 
-* [Zach Log] ()
+* [Zach Log] (Zach Log)
