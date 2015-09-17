@@ -1,0 +1,13 @@
+Week 2:
+
+(9/8/2015) -I gathered with my group members and discussed more basic information about our application. The discussion included application functionality and target audience. Began consolidating information to edit into an organized plan.
+
+-Created Persona for Jess Cashews and proofread other two personas.
+
+-Contributed to FitLivin Description
+
+(9/5/2015) Installed Android Studio.
+
+Week 1:
+
+(8/28/15) This week I gathered with group members and discussed the bare bones basics of the project. We came up with a title and I gave a few ideas about targeting specific athletes with our application by planning workouts geared to their sport.
