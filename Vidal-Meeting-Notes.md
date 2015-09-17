@@ -2,11 +2,11 @@
 
 Lawrence did not attend.
 
-Workouts for athletes.
+An app to track workouts for athletes, give advice, recommendations, etc.
 
 Android app.
 
-gamification 
+Look into [gamification](https://en.wikipedia.org/wiki/Gamification), make parts of it into a game of accumulating "points", provide entertaining animations on achievement of goals, etc.
 
 For next meeting:
 
