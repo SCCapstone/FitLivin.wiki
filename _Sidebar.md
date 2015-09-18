@@ -20,3 +20,7 @@
 ### Project Description
 
 * [Project Description] (Project Description)
+
+### Vidal Meeting Notes
+
+* [Meeting Notes] (Notes)
