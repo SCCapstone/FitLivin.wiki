@@ -23,4 +23,4 @@
 
 ### Vidal Meeting Notes
 
-* [Meeting Notes] (Notes)
+* [Meeting Notes] (Vidal Meeting Notes)
