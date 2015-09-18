@@ -1,20 +1,14 @@
 ### Personas
 * [Don Sanders](Don Sanders Persona)  
-
 * [Jess Cashews](Jess Cashews Persona)
-
 * [Sarah Matthews] (Sarah Matthews Persona)
 
 ### Logs
 
 * [Randon Log] (Randon Log)
-
 * [LJ Log] (LJ Log)
-
 * [Ben Log] (Ben Log)
-
 * [Jesse Log] (Jesse Log)
-
 * [Zach Log] (Zach Log)
 
 ### Project Description
