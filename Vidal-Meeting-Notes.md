@@ -1,4 +1,4 @@
-Sep 17
+**Sep 17**
 
 Lawrence did not attend.
 
