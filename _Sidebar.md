@@ -16,3 +16,7 @@
 * [Jesse Log] (Jesse Log)
 
 * [Zach Log] (Zach Log)
+
+### Project Description
+
+* [Project Description] (Project Description)
