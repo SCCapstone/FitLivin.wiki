@@ -1,7 +1,7 @@
 
 September 14th - 20th - Week 4
 
-I attended the first group meeting with the professor. Discussed what we were trying to accomplish and gained a better understanding of the process to do that. Watched more android studio tutorials. Organized the GitHub wiki page. Drew out a couple of rough designs for the app.
+I attended the first group meeting with the professor. Discussed what we were trying to accomplish and gained a better understanding of the process to do that. Watched more android studio tutorials. Organized the GitHub wiki page. Drew out a rough design for the app.
 
 September 7th - 13th - Week 3
 
