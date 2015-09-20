@@ -18,3 +18,5 @@
 ### Vidal Meeting Notes
 
 * [Meeting Notes] (Vidal Meeting Notes)
+
+### Rough Design
