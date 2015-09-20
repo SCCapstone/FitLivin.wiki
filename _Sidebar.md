@@ -23,3 +23,4 @@
 
 * [Lock Screen Design] (Lock Screen)
 * [In-depth Design] (In-depth Design)
+* [Main-Screen Design] (Main-Screen Design)
