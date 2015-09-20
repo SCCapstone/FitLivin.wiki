@@ -21,5 +21,5 @@
 
 ### Rough Design
 
-* [Lock Screen Design] (Lock Screen Design)
+* [Lock Screen Design] (Lock Screen)
 * [In-depth Design] (In-depth Design)
