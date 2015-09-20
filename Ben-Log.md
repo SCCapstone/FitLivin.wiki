@@ -1,3 +1,11 @@
+
+Week 3: 
+
+(9/19/15) -Created my note cards for application flow of control. 
+
+(9/17/15) -Had group meeting.
+
+
 Week 2:
 
 (9/8/2015) -I gathered with my group members and discussed more basic information about our application. The discussion included application functionality and target audience. Began consolidating information to edit into an organized plan.
