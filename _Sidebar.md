@@ -20,3 +20,5 @@
 * [Meeting Notes] (Vidal Meeting Notes)
 
 ### Rough Design
+
+* [Lock Screen Design] (Lock Screen)
