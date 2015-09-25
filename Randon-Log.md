@@ -1,3 +1,6 @@
+September 21st - 27th - Week 5
+
+Did a detailed design on the app.  I contributed to the intro, sign in, sign up, main, and points screen.
 
 September 14th - 20th - Week 4
 
