@@ -1,4 +1,8 @@
 
+Week 4: 
+
+(9/24/15) -Created mock screen for the stop watch. 
+
 Week 3: 
 
 (9/19/15) -Created my note cards for application flow of control. 
