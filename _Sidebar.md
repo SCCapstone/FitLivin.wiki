@@ -24,3 +24,11 @@
 * [Lock Screen Design] (Lock Screen)
 * [In-depth Design] (In-depth Design)
 * [Main-Screen Design] (Main-Screen Design)
+
+### Design
+* [Intro Screen] (Intro Screen)
+* [Sign In Screen] (Sign in Screen)
+* [Sign Up Screen] (Sign Up Screen)
+* [Main Screen] (Main Screen)
+* [Stopwatch] (Stopwatch)
+* [Points] (Points)
