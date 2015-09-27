@@ -30,5 +30,7 @@
 * [Sign In Screen] (Sign in Screen)
 * [Sign Up Screen] (Sign Up Screen)
 * [Main Screen] (Main Screen)
+* [Fitness Program] (Fitness Program)
 * [Stopwatch] (Stopwatch)
+* [Track Progress] (Track Progress)
 * [Points] (Points)
