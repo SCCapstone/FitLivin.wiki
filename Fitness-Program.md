@@ -1,1 +1,3 @@
+This is the page where the user will be able to decide which fitness program they would like to pursue. Once they click the workout, they will be directed to a screen that will give them the recommended workout. While they are engaging into the workout, they will be able to enter there reps to give them a better opportunity to track their progress. 
+
 ![](https://cloud.githubusercontent.com/assets/13972009/10123906/23cf3a40-6514-11e5-8273-770cd1197d31.png)
