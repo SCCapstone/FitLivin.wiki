@@ -32,5 +32,7 @@
 * [Main Screen] (Main Screen)
 * [Fitness Program] (Fitness Program)
 * [Stopwatch] (Stopwatch)
+* [BMI] (BMI)
+* [Nutrition] (Nutrition)
 * [Track Progress] (Track Progress)
 * [Points] (Points)
