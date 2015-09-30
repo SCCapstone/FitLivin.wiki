@@ -1,3 +1,11 @@
+Week 5: 9/28/15
+
+I created the Fitness Program page and the Track Progress page of the design. Watched a few more how to videos on Android and created first Hello World program. 
+
+Week 4: 9/21/15
+
+Began watching how to videos on Android studio. Had a couple of problems with Android Studio that are being worked out. 
+
 Week 3: 9/16/15
 
 Met with group to prepare for our first meeting with the professor. Made sure we are on the same page with many ideas that we hope to implement for the project. Also this week I committed code to GitHub and created the README.md file to have a starting point for the project.
