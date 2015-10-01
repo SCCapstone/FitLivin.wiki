@@ -1,4 +1,4 @@
-*** Oct 1
+### Oct 1
 
 [android backup](http://developer.android.com/guide/topics/data/backup.html)
 
@@ -17,7 +17,7 @@ For next meeting:
 * Functional requirements: 
 
 
-**Sep 17**
+##Sep 17
 
 Lawrence did not attend.
 
