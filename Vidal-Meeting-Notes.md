@@ -1,8 +1,8 @@
 ### Oct 1
 
-[android backup](http://developer.android.com/guide/topics/data/backup.html)
+You will be using [android backup](http://developer.android.com/guide/topics/data/backup.html), so read about it.
 
-[navigation drawer](https://developer.android.com/training/implementing-navigation/nav-drawer.html)
+You will be using [navigation drawer](https://developer.android.com/training/implementing-navigation/nav-drawer.html) so read about it.
 
 Need to flesh out the regimes: what do they contain. Data-gathering from the user should be done within the regime Views: rep counts, timer.
 
@@ -14,7 +14,7 @@ For next meeting:
 
 * Finish [Getting Started parts](https://developer.android.com/training/index.html)
 * Do [this](http://cse.sc.edu/capstone/news/gitignore-and-getting-ready-github)
-* Functional requirements: 
+* Functional requirements.
 
 
 ### Sep 17
