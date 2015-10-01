@@ -1,3 +1,22 @@
+*** Oct 1
+
+[android backup](http://developer.android.com/guide/topics/data/backup.html)
+
+[navigation drawer](https://developer.android.com/training/implementing-navigation/nav-drawer.html)
+
+Need to flesh out the regimes: what do they contain. Data-gathering from the user should be done within the regime Views: rep counts, timer.
+
+Try to cite regime origin. Use well-known authorities. 
+
+Rough designs and detailed designs look good. Think about Navigation.
+
+For next meeting:
+
+* Finish [Getting Started parts](https://developer.android.com/training/index.html)
+* Do [this](http://cse.sc.edu/capstone/news/gitignore-and-getting-ready-github)
+* Functional requirements: 
+
+
 **Sep 17**
 
 Lawrence did not attend.
@@ -10,4 +29,6 @@ Look into gamification, make parts of it into a game of accumulating "points", p
 
 For next meeting:
 
-Learn Android. Go over tutorial, build sample apps. http://developer.android.com/develop/index.html http://developer.android.com/training/index.html Rough Design milestone
+* Learn Android. Go over tutorial, build sample apps. http://developer.android.com/develop/index.html http://developer.android.com/training/index.html 
+
+* Rough Design milestone
