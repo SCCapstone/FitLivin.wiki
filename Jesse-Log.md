@@ -1,4 +1,4 @@
-WEEK 5 10/05/15: This week we set up our steps for creating the app. I helped us decide what order we needed to create each section of the app in. We discussed where we should start and what order we needed to do things in. We then wrote it all our in a step by step format. 
+WEEK 6 10/05/15: This week we set up our steps for creating the app. I helped us decide what order we needed to create each section of the app in. We discussed where we should start and what order we needed to do things in. We then wrote it all our in a step by step format. 
 
 
 WEEK 5 9/28/15: This week we had the flooding issues and didnt really do much for the project.
