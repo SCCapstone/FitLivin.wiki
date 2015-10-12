@@ -1,4 +1,12 @@
 
+Week 6:
+
+(10/11/15) -Met with group to create an outline of the app development. Created a template for our strength training program. 
+
+Week 5: 
+
+I did not complete anything due to the flood. 
+
 Week 4: 
 
 (9/24/15) -Created mock screen for the stop watch. 
