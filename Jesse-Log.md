@@ -1,3 +1,10 @@
+WEEK 5 10/05/15: This week we set up our steps for creating the app. I helped us decide what order we needed to create each section of the app in. We discussed where we should start and what order we needed to do things in. We then wrote it all our in a step by step format. 
+
+
+WEEK 5 9/28/15: This week we had the flooding issues and didnt really do much for the project.
+
+
+
 WEEK 4 9/21/15: This week i finalized a few hand drawn ideas for the app. I created what i thought would be good for each individual aspect of the app including the home page and navigation buttons. I then met with the group and discussed different ideas for the physical layout of the app. We agreed on a design and began to create the actual design for the app. I created the design for the BMI calculator and the Nutrition calculator. 
 
 
