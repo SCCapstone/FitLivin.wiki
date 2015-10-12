@@ -1,3 +1,7 @@
+October 3rd - 11th - Week 6
+
+Worked on Functional Requirements.
+
 September 21st - 27th - Week 5
 
 Did a detailed design on the app.  I contributed to the intro, sign in, sign up, main, and points screens.
