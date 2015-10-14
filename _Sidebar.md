@@ -36,3 +36,6 @@
 * [Nutrition] (Nutrition)
 * [Track Progress] (Track Progress)
 * [Points] (Points)
+
+### Functional Requirements
+* [Functional Requirements] (Functional Requirements)
