@@ -1,3 +1,7 @@
+Week 6: 10/5/15
+Worked on functional requirements with group
+
+
 Week 5: 9/28/15
 
 I created the Fitness Program page and the Track Progress page of the design. Watched a few more how to videos on Android and created first Hello World program. 
