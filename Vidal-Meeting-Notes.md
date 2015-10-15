@@ -1,3 +1,18 @@
+### Oct 15
+
+For December demo:
+
+1. Deployed app
+2. Main screen, and something else
+3. Use backup API. 
+4. Use [storage](http://developer.android.com/guide/topics/data/data-storage.html): store BMI number that user enters, quit app, restart app, see past BMI numbers.
+
+For next meeting:
+
+* Source control milestone:
+* Start coding.
+
+
 ### Oct 1
 
 You will be using [android backup](http://developer.android.com/guide/topics/data/backup.html), so read about it.
