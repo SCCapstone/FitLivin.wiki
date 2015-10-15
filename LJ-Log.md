@@ -1,3 +1,11 @@
-WEEK 1 (Sep. 7th) - Met with group to discuss the initiation of our project and the route we are planning on heading.
+WEEK 1 (Sep. 7th) - Met with group to discuss the initiation of our project and the route we are planning on heading. We all created a Facebook group for easy communication and decided to use Android studio to build our app.
 
-WEEK 2 (Sep. 14th) - Met with the group again just to make sure that we are all on the same page for the project, and that all of our logs are up to date.
+WEEK 2 (Sep. 14th) - Met with the group again just to make sure that we are all on the same page for the project, and that all of our logs are up to date. We all discussed the use of Android studio and downloaded it to our computers. We also decided on our target audience and the direction we want to take our app. This week was our first meeting with professor Vidal.
+
+WEEK 3 (Sep. 21st) - This week we all met up together to draw up/create rough drafts of the layout of each page of the application. We each chose a page or two and drafted up an idea of how the layout should look.
+
+WEEK 4 (Sep. 28th) - This week we met as a group to make sure we were all on the same page before our meeting. We finalized the layouts of each page and discussed how the app should flow. We feel that we have a good start to what our app will look like. We also met with professor Vidal to discuss steps moving forward.
+
+WEEK 5 (Oct. 5th) - This week was the flooding/state crisis so I did not get much of anything done. 
+
+WEEK 6 (Oct. 12th) - This week we met as a group to make sure we are all prepared for our meeting. We once again discussed the UI and functionality of the app. We also made sure each member is comfortable with Android studios and GitHub. We began practicing pushing and pulling to GitHub so that we are prepared for our next steps moving forward. We also met with professor Vidal to discuss where we stand.
