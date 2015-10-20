@@ -39,3 +39,7 @@
 
 ### Functional Requirements
 * [Functional Requirements] (Functional Requirements)
+
+### Architecture
+ * [Architecture] (Architecture)
+
