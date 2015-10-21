@@ -9,3 +9,5 @@ WEEK 4 (Sep. 28th) - This week we met as a group to make sure we were all on the
 WEEK 5 (Oct. 5th) - This week was the flooding/state crisis so I did not get much of anything done. 
 
 WEEK 6 (Oct. 12th) - This week we met as a group to make sure we are all prepared for our meeting. We once again discussed the functionality and navigation of the app. We also made sure each member is comfortable with Android studios and GitHub. We began practicing pushing and pulling to GitHub so that we are prepared for our next steps moving forward. We also met with professor Vidal to discuss where we stand.
+
+WEEK 7 (Oct. 19th) - This week we met early on as a group to discuss the flow of the app as well as put together a UML diagram to help us get started. We also met again later on in the week to get a start on the coding.
