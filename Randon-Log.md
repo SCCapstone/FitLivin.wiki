@@ -1,6 +1,6 @@
 October 12th - 19th - Week 7
 
-
+Developed Architecture of Code. Started coding the project. Began with creating classes and buttons.
 
 October 3rd - 11th - Week 6
 
