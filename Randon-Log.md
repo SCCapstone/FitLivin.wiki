@@ -1,3 +1,7 @@
+October 12th - 19th - Week 7
+
+
+
 October 3rd - 11th - Week 6
 
 Worked on Functional Requirements.
