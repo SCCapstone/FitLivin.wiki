@@ -10,4 +10,6 @@ WEEK 5 (Oct. 5th) - This week was the flooding/state crisis so I did not get muc
 
 WEEK 6 (Oct. 12th) - This week we met as a group to make sure we are all prepared for our meeting. We once again discussed the functionality and navigation of the app. We also made sure each member is comfortable with Android studios and GitHub. We began practicing pushing and pulling to GitHub so that we are prepared for our next steps moving forward. We also met with professor Vidal to discuss where we stand.
 
-WEEK 7 (Oct. 19th) - This week we met early on as a group to discuss the flow of the app as well as put together a UML diagram to help us get started. We also met again later on in the week to get a start on the coding.
+WEEK 7 (Oct. 19th) - This week we met early on as a group to discuss the flow of the app as well as put together a UML diagram to help us get started on how we are connecting the different pages. We also met again later on in the week to get a start on the coding. I am still figuring out how to get rid of a few errors with my program on Android studios. 
+
+WEEK 8 (Oct. 26th) - Met on early this week to see where we stand and talk about some of our storage options for the app. We were originally thinking about connecting to Facebook, so each user is unique, but I brought up the idea of simply using GoogleDrive instead.
