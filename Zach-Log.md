@@ -1,4 +1,10 @@
+
+Week 7: 10/12/15
+
+Worked with group on outline of code. Began working on code for the project. Added classes and button. 
+
 Week 6: 10/5/15
+
 Worked on functional requirements with group
 
 
