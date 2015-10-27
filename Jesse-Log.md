@@ -1,3 +1,7 @@
+WEEK 8 10/19/15: This week i made sure i had my android studio set up correctly. I made sure i could push and pull from the GitHub which i was able to correctly. I then played around with the android studio to get the hang of it and to make sure i could do some things for the project next week.
+
+WEEK 7 10/12/15: I didnt do much this week. We completed our milsetone ahead of time and we have our project idea pretty well set up.
+
 WEEK 6 10/05/15: This week we set up our steps for creating the app. I helped us decide what order we needed to create each section of the app in. We discussed where we should start and what order we needed to do things in. We then wrote it all our in a step by step format. 
 
 
