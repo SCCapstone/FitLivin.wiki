@@ -4,6 +4,10 @@ Look into [parse](https://parse.com/products/core) for cloud database.
 
 I was able to clone, build, and run the current repo. I just File->New Project form Github. When it opens I just have to click on the Link Gradle project, click OK, wait a bit. There is a still a error with the modules.xml file, but that does not seem to matter.
 
+Ok, I just [committed](https://github.com/SCCapstone/FitLivin/commit/0267f0c34d34ead0f7e11c4ca16f613858da74f9) cleaner versions of modules.xml and vcs.xml These should help with future commits. 
+
+Everyone just clone this repo into a directory called "FitLivin"
+
 For next meeting:
 
 * Demo app. Every meeting from now on should be a demo of new features added.
