@@ -1,3 +1,11 @@
+### Oct 29
+
+Look into [parse](https://parse.com/products/core) for cloud database.
+
+For next meeting:
+
+* Demo app. Every meeting from now on should be a demo of new features added.
+
 ### Oct 15
 
 For December demo:
