@@ -1,3 +1,7 @@
+Week 8: 10/19/15
+
+Work on setting up the pages for the project. Worked on BMI calculator, fitness screen. Having issues with the background image. 
+
 
 Week 7: 10/12/15
 
