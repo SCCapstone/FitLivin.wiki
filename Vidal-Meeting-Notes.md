@@ -2,6 +2,8 @@
 
 Look into [parse](https://parse.com/products/core) for cloud database.
 
+I was able to clone, build, and run the current repo. I just File->New Project form Github. When it opens I just have to click on the Link Gradle project, click OK, wait a bit. There is a still a error with the modules.xml file, but that does not seem to matter.
+
 For next meeting:
 
 * Demo app. Every meeting from now on should be a demo of new features added.
