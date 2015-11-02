@@ -1,3 +1,7 @@
+October 20th - 29th - Week 8
+
+Set up a few more pages. Starting to work on data backup.
+
 October 12th - 19th - Week 7
 
 Developed Architecture of Code. Started coding the project. Began with creating classes and buttons.
