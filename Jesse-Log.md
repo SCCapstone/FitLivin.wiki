@@ -1,3 +1,5 @@
+WEEK 10 11/02/15: This week i continued to work on some of the cosmetic issues with the app in android studio. I also worked on setting up my git email because i was having some issues with that 
+
 WEEK 9 10/26/15: This week i worked some on the some of the cosmetic appearances of the app in android studio, I helped to put some buttons on the gender so the user can easily select what gender they are when inputting their personal information. I also set up my git email to my school me using the command prompt.  
 
 WEEK 8 10/19/15: This week i made sure i had my android studio set up correctly. I made sure i could push and pull from the GitHub which i was able to correctly. I then played around with the android studio to get the hang of it and to make sure i could do some things for the project next week.
