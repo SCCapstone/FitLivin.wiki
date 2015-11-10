@@ -1,7 +1,9 @@
 Week 10: 
+
 (11/9/15-11/10/15)- Worked with Randon and Zach, primarily on Randon's computer, on fixing the fragment info. Watched numerous tutorials and was able to create a proper fragment. We had an overlapping issue that we struggled to fix. 
 
-Week 9: 
+Week 9:
+ 
 (11/2/15)- Discussed background image issue with Randon and Zach. Was not present for office meeting. 
 
 Week 8: 
