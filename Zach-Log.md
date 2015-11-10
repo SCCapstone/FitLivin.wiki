@@ -1,3 +1,23 @@
+Week 11: 11/9/15
+
+Worked with group to figure out the fragmentation issue. 
+Produced the workouts for the Strength, Body Building, and Cardio section of our application. 
+
+
+
+Week 10: 11/2/15
+
+Meet with Dr. Vidal with Randon to get the background image corrected. 
+
+
+
+Week 9: 10/26/15
+
+Began researching background. 
+Still having issues with the background image
+
+
+
 Week 8: 10/19/15
 
 Work on setting up the pages for the project. Worked on BMI calculator, fitness screen. Having issues with the background image. 
