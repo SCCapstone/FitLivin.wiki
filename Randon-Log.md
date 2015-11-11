@@ -1,4 +1,12 @@
-October 20th - 29th - Week 8
+Week 10: 11/9/15
+
+Had to go go back and make many changes. Had to convert activities to fragments and still trying to figure out how to pass data.
+
+Week 09: 11/2/15
+
+Was able to get background image sorted out. Time to start transferring data throughout the app.
+
+October 20th - 26th - Week 8
 
 Set up a few more pages. Starting to work on data backup.
 
