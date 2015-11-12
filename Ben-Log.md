@@ -4,7 +4,7 @@ Week 10:
 
 (11/10/15)- Watched numerous fragment tutorial videos and worked on creating a basic project to learn the concept. 
 
-(11/11/15)- Met with Dr. Vidal and Randon to iron out details of fragment containers. 
+(11/11/15)- Met with Dr. Vidal and Randon to iron out details of fragment containers. Created fragments for bodybuilding and strength training. 
 
 Week 9:
  
