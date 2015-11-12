@@ -1,3 +1,11 @@
+### Nov 12
+
+Demo: App loads on simulator. Can move between screens.
+
+For next meeting:
+
+* final demo
+
 ### Oct 29
 
 Look into [parse](https://parse.com/products/core) for cloud database.
@@ -17,9 +25,9 @@ For next meeting:
 For December demo:
 
 1. Deployed app
-2. Main screen, and something else
-3. Use backup API. 
-4. Use [storage](http://developer.android.com/guide/topics/data/data-storage.html): store BMI number that user enters, quit app, restart app, see past BMI numbers.
+2. Main screen, and something else, some navigation
+3. Use [parse](https://parse.com/products/core) to store BMI number that user enters, quit app, restart app, see past BMI numbers.
+4. Looks OK.
 
 For next meeting:
 
