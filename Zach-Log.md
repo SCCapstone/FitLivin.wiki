@@ -1,3 +1,9 @@
+Week 12: 11/16/15
+
+Met with group to fix issues as well as implement parse into the code. 
+
+
+
 Week 11: 11/9/15
 
 Worked with group to figure out the fragmentation issue. 
