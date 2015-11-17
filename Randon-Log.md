@@ -1,3 +1,7 @@
+Week 12: 11/16/15
+
+Implemented parse code and organized some of the layouts.
+
 Week 11: 11/9/15
 
 Had to go go back and make many changes. Had to convert activities to fragments and still trying to figure out how to pass data.
