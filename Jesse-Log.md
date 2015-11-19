@@ -1,3 +1,5 @@
+WEEK 12 11/16/15:had an issue with being able to push back to the GitHub. I think i was able to resolve it. Met with group to work on the backining up to the cloud issue we were having. Tried to work on some more cosmetic issues with the app
+
 WEEK 11 11/09/15:This week i wasnt able to do too much. We had an issue with fragments so i met up with my group members a few days to try and figure out our fragmenting problem. I also did some research on various workouts we could use for the app. tried to find some credible sources to quote in the app. 
 
 WEEK 10 11/02/15: This week i continued to work on some of the cosmetic issues with the app in android studio. I also worked on setting up my git email because i was having some issues with that 
