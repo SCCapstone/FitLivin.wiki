@@ -1,5 +1,7 @@
 Week 11: 
 
+(11/19/15)- Worked on the layout of the Fitness program menu and researched information about parse for data storage. 
+
 (11/16/15)- Worked on organizing the layout of our buttons and aligning them appropriately. Researched parse information with Randon and Zach. 
 
 Week 10: 
