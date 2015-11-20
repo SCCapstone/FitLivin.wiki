@@ -16,6 +16,6 @@ WEEK 8 (Oct. 26th) - This was a very productive week for my team and I. We met a
 
 WEEK 9 (Nov. 2nd) - I did not get a chance to work on the app this week. 
 
-WEEK 10 (Oct. 9th) -
+WEEK 10 (Oct. 9th) - Met with Professor Vidal to discuss what needs to be done for our December demo. My group and I talked about what parts we need to work on and how we should split up the work. 
 
 WEEK 11 (Nov. 16) -
