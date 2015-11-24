@@ -18,4 +18,6 @@ WEEK 9 (Nov. 2nd) - I did not get a chance to work on the app this week.
 
 WEEK 10 (Oct. 9th) - Met with Professor Vidal to discuss what needs to be done for our December demo. My group and I met and talked about what parts we need to work on and how we should split up the work. Together we fixed a few issues and researched how to pass data. 
 
-WEEK 11 (Nov. 16) - This week we met up as a group to work on implementing the parse code. I also researched a lot about how to set up the BMI calculator as well as Nutrition calculator. I was having trouble with my Android Studios/GitHub connection and it would not allow me to load our most recent project. Due to this...I was unable to code the BMI calculator, but I hope to do so as soon as I meet with you to figure out my issue. 
+WEEK 11 (Nov. 16th) - This week we met up as a group to work on implementing the parse code. I also researched a lot about how to set up the BMI calculator as well as Nutrition calculator. I was having trouble with my Android Studios/GitHub connection and it would not allow me to load our most recent project. Due to this...I was unable to code the BMI calculator, but I hope to do so as soon as I meet with you to figure out my issue. 
+
+WEEK 12 (Nov. 23rd) - This week I met up with my group to discuss what needs to get done this final week. I wrote the code for the BMI calculator so that it would function properly. I also worked on the bodybuilding fragments to get that moving along.
