@@ -1,3 +1,7 @@
+Week 13: 11/23/15
+
+Getting ready for DEMO Day. Cleaning the interfaces and testing to make sure data is being transferred through the app and parse backup system correctly. 
+
 Week 12: 11/16/15
 
 Implemented parse code and organized some of the layouts.
