@@ -1,3 +1,13 @@
+Week 14: 11/30/15
+
+Fixed all strength training pages. Prepared with group for demo. Cleaned up minor things on app. Getting app put on my phone for demo.
+
+
+Week 13: 11/23/15
+
+Met with group to finish parse as well as worked on some pictures
+
+
 Week 12: 11/16/15
 
 Met with group to fix issues as well as implement parse into the code. 
