@@ -1,6 +1,7 @@
 Week 13:
 
 (11/30/2015)- Completed all bodybuilding workout pages. 
+
 Week 12: 
 
 (11/23/15)- Worked on design for workout pages, learned to organize layout effectively. 
