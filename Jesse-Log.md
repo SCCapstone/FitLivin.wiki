@@ -1,3 +1,5 @@
+WEEK 12 11/23/15:Was able to set up the look of the nutrition and bmi calculator. helped to make the workout pages match the other pages in color and style. Also changed the appearance of the the points page. Added appropriate titles to every page and centered them. 
+
 WEEK 12 11/16/15:had an issue with being able to push back to the GitHub. I think i was able to resolve it. Met with group to work on the backining up to the cloud issue we were having. Tried to work on some more cosmetic issues with the app. Have been pushing some but apparently it wasnt working. Got it fixed this week and pushed successfully a few times. Working on some cosmetics on the points page and the nutrition page. 
 
 WEEK 11 11/09/15:This week i wasnt able to do too much. We had an issue with fragments so i met up with my group members a few days to try and figure out our fragmenting problem. I also did some research on various workouts we could use for the app. tried to find some credible sources to quote in the app. 
