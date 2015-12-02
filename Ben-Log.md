@@ -1,10 +1,11 @@
 Week 13:
+(12/1/2015)- Worked on the max page and reviewed points page. 
 
 (11/30/2015)- Completed all bodybuilding workout pages. 
 
 Week 12: 
 
-(11/23/15)- Worked on design for workout pages, learned to organize layout effectively. 
+(11/23/15)- Worked on design for workout pages, learned to organize layout effectively. Helped create math for BMI. 
 
 Week 11: 
 
