@@ -1,4 +1,5 @@
 Week 13:
+
 (12/1/2015)- Worked on the max page and reviewed points page. 
 
 (11/30/2015)- Completed all bodybuilding workout pages. 
