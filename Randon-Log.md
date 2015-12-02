@@ -1,3 +1,7 @@
+Week 14: 11/30/15
+
+Continued cleaning interfaces. Added some more functionality to profile and points page.
+
 Week 13: 11/23/15
 
 Getting ready for DEMO Day. Cleaning the interfaces and testing to make sure data is being transferred through the app and parse backup system correctly. 
