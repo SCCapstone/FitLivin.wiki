@@ -1,4 +1,5 @@
 Week 13:
+(12/2/2015)- Worked on making more practical variable names throughout the project and documenting the strength and max pages. Changed fragment names in order to improve organization, as some of them featured a numeric at the end and others text. Wrapped up view for final meeting. 
 
 (12/1/2015)- Worked on the max page and reviewed points page. 
 
