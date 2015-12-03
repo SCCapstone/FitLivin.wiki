@@ -1,3 +1,5 @@
+WEEK 12 11/30/15:Added points to completing workout on body building day one. Added points fragment so that it adds up points for completing a workout. Cleaned up the body building interface and made sure all the code was properly commented 
+
 WEEK 12 11/23/15:Was able to set up the look of the nutrition and bmi calculator. helped to make the workout pages match the other pages in color and style. Also changed the appearance of the the points page. Added appropriate titles to every page and centered them. 
 
 WEEK 12 11/16/15:had an issue with being able to push back to the GitHub. I think i was able to resolve it. Met with group to work on the backining up to the cloud issue we were having. Tried to work on some more cosmetic issues with the app. Have been pushing some but apparently it wasnt working. Got it fixed this week and pushed successfully a few times. Working on some cosmetics on the points page and the nutrition page. 
