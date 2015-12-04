@@ -1,3 +1,7 @@
+### Dec 4
+
+Demo: Looks good. Data saved to parse.
+
 ### Dec 3
 
 No one showed up!
