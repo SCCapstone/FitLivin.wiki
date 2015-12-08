@@ -1,3 +1,7 @@
+Week 15: 12/7/15
+
+Final meeting with group to put our finishing touches on the project and presentation.
+
 Week 14: 11/30/15
 
 Continued cleaning interfaces. Added some more functionality to profile and points page.
