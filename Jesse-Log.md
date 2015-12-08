@@ -1,3 +1,5 @@
+WEEK 13 12/7/15: Met with the group to finalize anything before our final presentation. Did the reviews of all my wonderful teammates and finished up anything else needed to be done for this semester. 
+
 WEEK 12 11/30/15:Added points to completing workout on body building day one. Added points fragment so that it adds up points for completing a workout. Cleaned up the body building interface and made sure all the code was properly commented 
 
 WEEK 12 11/23/15:Was able to set up the look of the nutrition and bmi calculator. helped to make the workout pages match the other pages in color and style. Also changed the appearance of the the points page. Added appropriate titles to every page and centered them. 
