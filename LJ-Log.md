@@ -24,4 +24,4 @@ WEEK 12 (Nov. 23rd) - This week was a very busy week for our group. I met up wit
 
 Week 13 (Nov. 30th) - This final week I finished up the weight loss fragments and we met up as a group to install the app on to an android device. We also went through and made sure our documentation was up to date for our classes. We each commented on a few classes and made sure we are comfortable with where we stand for our demo next week. We are meeting up with professor Vidal to show him where we stand for our presentation.
 
-Week 14 (Dec. 6th) - This is the week of our demo. Professor Vidal was satisfied with our app when we presented it to him last week. We will meet up once last time before our demo to make sure our presentation is constructed and ready to go. 
+Week 14 (Dec. 6th) - This is the week of our demo. Professor Vidal was satisfied with our app when we presented it to him last week. We all got together for one final meeting to make sure our presentation is constructed and ready to go. I created the powerpoint and we rehearsed our presentation a few times so that we are all comfortable with what we have to present. It's been a great semester working with my team! 
