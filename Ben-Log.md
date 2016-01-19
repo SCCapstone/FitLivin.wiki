@@ -1,3 +1,9 @@
+Semester 2:
+ 
+Week 1: 
+
+(1/18/15)- Initial meeting with group. Mapped out short-term goals. Plan to work on interface issues.  
+--------------------
 Week 13:
 
 (12/7/2015)- Final meeting with group to put finishing touches on presentation. 
