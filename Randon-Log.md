@@ -1,3 +1,11 @@
+# Semester 2:
+ 
+Week 1: 
+
+(1/12/15)- Communicated with new member Parth to make sure he understands our intentions. 
+ 
+--------------------
+
 Week 15: 12/7/15
 
 Final meeting with group to put our finishing touches on the project and presentation. Helped with power-point and app demo.
