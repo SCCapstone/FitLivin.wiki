@@ -1,3 +1,5 @@
+WEEK 14 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. 
+
 WEEK 14 1/11/16: This week I met with the group and met our new member. We added him to our facebook group and then began to discuss how we wanted implement our sign in/ sign up page. 
 
 WEEK 13 12/7/15: Met with the group to finalize anything before our final presentation. Did the reviews of all my wonderful teammates and finished up anything else needed to be done for this semester. 
