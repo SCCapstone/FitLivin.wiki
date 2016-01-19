@@ -6,6 +6,8 @@ Week 1:
  
 --------------------
 
+# Semester 1:
+
 Week 15: 12/7/15
 
 Final meeting with group to put our finishing touches on the project and presentation. Helped with power-point and app demo.
