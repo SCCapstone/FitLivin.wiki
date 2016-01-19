@@ -10,6 +10,7 @@
 * [Ben Log] (Ben Log)
 * [Jesse Log] (Jesse Log)
 * [Zach Log] (Zach Log)
+* [Parth Log] (Parth Log)
 
 ### Project Description
 
