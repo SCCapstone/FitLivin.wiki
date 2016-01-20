@@ -1,6 +1,10 @@
 # Semester 2 - CSCE 492
 
-Week 1: 12/11/16
+Week 2: 1/18/16
+
+Figured out how to switch all of the necessary pages to "Scroll View" so the user can scroll through the page. 
+
+Week 1: 1/11/16
 
 Talked with new member Choksi Parth to familiarize him with the project 
 
