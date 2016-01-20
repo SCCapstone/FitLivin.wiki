@@ -1,3 +1,8 @@
+
+
+
+***
+
 Week 14: 11/30/15
 
 Fixed all strength training pages. Prepared with group for demo. Cleaned up minor things on app. Getting app put on my phone for demo.
