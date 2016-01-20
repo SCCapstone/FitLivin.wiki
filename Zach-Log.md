@@ -1,6 +1,7 @@
 # Semester 2 - CSCE 492
 
 Week 1: 12/11/16
+
 Talked with new member Choksi Parth to familiarize him with the project 
 
 ***
