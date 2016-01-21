@@ -1,3 +1,12 @@
+### Jan 21
+
+Demo.
+
+For next meeting:
+
+* Start reading about [Testing](http://developer.android.com/tools/testing/testing_android.html)
+* Add beta features to Issues (associated with Beta Milestone)
+
 ### Dec 4
 
 Demo: Looks good. Data saved to parse.
