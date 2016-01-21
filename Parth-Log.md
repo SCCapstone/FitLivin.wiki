@@ -1,0 +1,5 @@
+# Semester SP 2016 - CSCE 492
+### Week 1: 1/11/16
+ Learned about git and the project. Cloned it into android sdk.
+### Week 2: 1/18/16
+ Implemented the sign up and login for the app using Parse. 
