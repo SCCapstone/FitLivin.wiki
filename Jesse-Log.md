@@ -1,4 +1,4 @@
-WEEK 14 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. 
+WEEK 14 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. I fixed the points page and the nutrition calc page so that they would both look the same on all devices.
 
 WEEK 14 1/11/16: This week I met with the group and met our new member. We added him to our facebook group and then began to discuss how we wanted implement our sign in/ sign up page. 
 
