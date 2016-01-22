@@ -2,4 +2,4 @@
 ### Week 1: 1/11/16
  Learned about git and the project. Cloned it into android sdk.
 ### Week 2: 1/18/16
- Implemented the sign up and login for the app using Parse. 
+ Implemented the sign up and login for the app using Parse. Added pointer fields to data to track who saves the data   everytime it is created.
