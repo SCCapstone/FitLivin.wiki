@@ -3,6 +3,7 @@
 Week 1: 
 
 (1/18/15)- Initial meeting with group. Mapped out short-term goals. Plan to work on interface issues. 
+(1/21/15)- 
  
 --------------------
 Week 13:
