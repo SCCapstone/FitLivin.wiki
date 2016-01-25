@@ -1,9 +1,15 @@
 # Semester 2:
+
+Week 2: 
+
+(1/25/16)- Worked on converting all workout pages into clean scrollables. 
  
 Week 1: 
 
-(1/18/15)- Initial meeting with group. Mapped out short-term goals. Plan to work on interface issues. 
-(1/21/15)- 
+(1/21/16)- Worked on getting the app in relative layout so that it would fit all device screens appropriately. 
+ 
+(1/18/16)- Initial meeting with group. Mapped out short-term goals. Plan to work on interface issues. 
+
  
 --------------------
 Week 13:
