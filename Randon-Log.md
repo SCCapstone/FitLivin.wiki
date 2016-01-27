@@ -1,12 +1,16 @@
 # Semester 2:
 
+Week 3: 
+
+(1/25/16)- Added radio button for gender in Sign up page.Implemented Nutrition page.
+
 Week 2: 
 
-(1/18/15)- Had our first group meeting of the semester. Cleaned up layouts for workout pages. Added more logic to BMI page. Added graph to Progress page.
+(1/18/16)- Had our first group meeting of the semester. Cleaned up layouts for workout pages. Added more logic to BMI page. Added graph to Progress page.
  
 Week 1: 
 
-(1/11/15)- Communicated with new member Parth to make sure he understands our intentions. 
+(1/11/16)- Communicated with new member Parth to make sure he understands our intentions. 
  
 --------------------
 
