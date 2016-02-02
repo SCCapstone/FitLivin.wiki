@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 3:
+
+(2/1/16)- Worked on test for app. 
+
 Week 2: 
 
 (1/25/16)- Worked on converting all workout pages into clean scrollables. 
