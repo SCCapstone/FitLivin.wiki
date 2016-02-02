@@ -1,5 +1,15 @@
 # Semester 2 - CSCE 492
 
+Week 4: 2/1/16
+
+Continued fixing the format. Some testing has been implemented. Looking into unit testing. 
+Going to fix other issues with application. 
+Meeting with Vidal this week to show him our progress. 
+
+Week 3: 1/25/16
+
+Fixed layout issues with the body building pages and researched testing 
+
 Week 2: 1/18/16
 
 Figured out how to switch all of the necessary pages to "Scroll View" so the user can scroll through the page. 
