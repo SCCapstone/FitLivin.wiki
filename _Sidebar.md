@@ -6,7 +6,7 @@
 ### Logs
 
 * [Randon Log] (Randon Log)
-* [LJ Log] (LJ Log)
+* [Former Member LJ Log] (Former Member LJ Log)
 * [Ben Log] (Ben Log)
 * [Jesse Log] (Jesse Log)
 * [Zach Log] (Zach Log)
