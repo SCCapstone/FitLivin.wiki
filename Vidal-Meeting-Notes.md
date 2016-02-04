@@ -1,3 +1,14 @@
+### Feb 4
+
+Have a behavioral test.
+
+Demo new features: signup, login, plot, data stored in parse
+
+For next meeting:
+
+* Add unit tests, they go in /src/test/java/
+* Demo
+
 ### Jan 21
 
 Demo.
