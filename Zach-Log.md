@@ -3,9 +3,13 @@
 Week 4: 2/1/16
 
 Continued fixing the format. Some testing has been implemented. Looking into unit testing. 
+
 Going to fix other issues with application. 
+
 Meeting with Vidal this week to show him our progress. 
+
 Created some behavior test. 
+
 Started working on StopWatch implementation.
 
 Week 3: 1/25/16
