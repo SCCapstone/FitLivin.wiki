@@ -1,6 +1,6 @@
 # Semester 2 - CSCE 492
 
-Week 4: 2/1/16
+## Week 4: 2/1/16
 
 Continued fixing the format. Some testing has been implemented. Looking into unit testing. 
 
