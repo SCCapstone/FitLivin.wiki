@@ -12,15 +12,15 @@ Created some behavior test.
 
 Started working on StopWatch implementation.
 
-Week 3: 1/25/16
+## Week 3: 1/25/16
 
 Fixed layout issues with the body building pages and researched testing 
 
-Week 2: 1/18/16
+## Week 2: 1/18/16
 
 Figured out how to switch all of the necessary pages to "Scroll View" so the user can scroll through the page. 
 
-Week 1: 1/11/16
+## Week 1: 1/11/16
 
 Talked with new member Choksi Parth to familiarize him with the project 
 
