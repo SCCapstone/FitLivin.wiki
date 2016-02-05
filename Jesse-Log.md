@@ -1,3 +1,5 @@
+WEEK 16 2/1/16: This week we worked on testing the project 
+
 WEEK 15 1/25/16: I fixed the format of all the weightloss pages. We changed them to make the scroll-able so i then when into each page and changed them to the correct order of header-image-workout detail. I made sure every page was in the correct workout order and was scroll-able.  
 
 WEEK 14 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. I fixed the points page and the nutrition calc page so that they would both look the same on all devices.
