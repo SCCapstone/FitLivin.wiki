@@ -1,5 +1,11 @@
 # Semester 2 - CSCE 492
 
+## Week 5: 2/8/16
+
+Fixed layout on StopWatch. Fixing the "start, stop, and reset" functionality. 
+
+Looking into more ideas for the application
+
 ## Week 4: 2/1/16
 
 Continued fixing the format. Some testing has been implemented. Looking into unit testing. 
