@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 4: 
+
+(2/1/16)- Added unit and behavior testing.
+
 Week 3: 
 
 (1/25/16)- Added radio button for gender in Sign up page.Implemented Nutrition page.
