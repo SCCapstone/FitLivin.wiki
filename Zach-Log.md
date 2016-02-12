@@ -2,7 +2,7 @@
 
 ## Week 5: 2/8/16
 
-Fixed layout on StopWatch. Fixing the "start, stop, and reset" functionality. 
+Fixed layout on StopWatch. Fixed the "start, stop, and reset" functionality using Chronometer. 
 
 Looking into more ideas for the application
 
