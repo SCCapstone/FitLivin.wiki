@@ -1,3 +1,5 @@
+WEEK 17 2/8/16: This week i changed the background to all 15 of the different workout pages to look better with the images as apposed to the login screen background and then i went through to every image in every workout page and made them clickable buttons so that we can add audio tutorials to each different workout that the user is to perform
+
 WEEK 16 2/1/16: This week we worked on testing the project 
 
 WEEK 15 1/25/16: I fixed the format of all the weightloss pages. We changed them to make the scroll-able so i then when into each page and changed them to the correct order of header-image-workout detail. I made sure every page was in the correct workout order and was scroll-able.  
