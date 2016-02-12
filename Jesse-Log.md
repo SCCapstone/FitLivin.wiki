@@ -1,18 +1,18 @@
-WEEK 17 2/8/16: This week i changed the background to all 15 of the different workout pages to look better with the images as apposed to the login screen background and then i went through to every image in every workout page and made them clickable buttons so that we can add audio tutorials to each different workout that the user is to perform
+WEEK 20 2/8/16: This week i changed the background to all 15 of the different workout pages to look better with the images as apposed to the login screen background and then i went through to every image in every workout page and made them clickable buttons so that we can add audio tutorials to each different workout that the user is to perform
 
-WEEK 16 2/1/16: This week we worked on testing the project 
+WEEK 19 2/1/16: This week we worked on testing the project 
 
-WEEK 15 1/25/16: I fixed the format of all the weightloss pages. We changed them to make the scroll-able so i then when into each page and changed them to the correct order of header-image-workout detail. I made sure every page was in the correct workout order and was scroll-able.  
+WEEK 18 1/25/16: I fixed the format of all the weightloss pages. We changed them to make the scroll-able so i then when into each page and changed them to the correct order of header-image-workout detail. I made sure every page was in the correct workout order and was scroll-able.  
 
-WEEK 14 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. I fixed the points page and the nutrition calc page so that they would both look the same on all devices.
+WEEK 17 1/18/16: Had first big meeting with the whole group together. We discussed what we needed to get done in the near future. We worked some with the layouts and discussed how we are plan to do the the progress tracking page and then we split up the work and decided what dates we need to have what things done by. I fixed the points page and the nutrition calc page so that they would both look the same on all devices.
 
-WEEK 14 1/11/16: This week I met with the group and met our new member. We added him to our facebook group and then began to discuss how we wanted implement our sign in/ sign up page. 
+WEEK 16 1/11/16: This week I met with the group and met our new member. We added him to our facebook group and then began to discuss how we wanted implement our sign in/ sign up page. 
 
-WEEK 13 12/7/15: Met with the group to finalize anything before our final presentation. Did the reviews of all my wonderful teammates and finished up anything else needed to be done for this semester. 
+WEEK 15 12/7/15: Met with the group to finalize anything before our final presentation. Did the reviews of all my wonderful teammates and finished up anything else needed to be done for this semester. 
 
-WEEK 12 11/30/15:Added points to completing workout on body building day one. Added points fragment so that it adds up points for completing a workout. Cleaned up the body building interface and made sure all the code was properly commented 
+WEEK 14 11/30/15:Added points to completing workout on body building day one. Added points fragment so that it adds up points for completing a workout. Cleaned up the body building interface and made sure all the code was properly commented 
 
-WEEK 12 11/23/15:Was able to set up the look of the nutrition and bmi calculator. helped to make the workout pages match the other pages in color and style. Also changed the appearance of the the points page. Added appropriate titles to every page and centered them. 
+WEEK 13 11/23/15:Was able to set up the look of the nutrition and bmi calculator. helped to make the workout pages match the other pages in color and style. Also changed the appearance of the the points page. Added appropriate titles to every page and centered them. 
 
 WEEK 12 11/16/15:had an issue with being able to push back to the GitHub. I think i was able to resolve it. Met with group to work on the backining up to the cloud issue we were having. Tried to work on some more cosmetic issues with the app. Have been pushing some but apparently it wasnt working. Got it fixed this week and pushed successfully a few times. Working on some cosmetics on the points page and the nutrition page. 
 
