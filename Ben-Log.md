@@ -22,7 +22,7 @@ Week 2:
 
 Week 1:
 
-(1/11/16) - Initial group meeting. 
+(1/11/16) - Initial group communication. 
  
 --------------------
 Week 13:
