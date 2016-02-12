@@ -1,22 +1,28 @@
 # Semester 2:
-Week 4: 
 
-(2/
+Week 5: 
 
-Week 3:
+(2/12/16)- Recorded fitfacts. 
+
+(2/9/16)- Discussed new features to add to application. Helped get audio working for 'fitfacts' clickable buttons. 
+
+Week 4:
 
 (2/1/16)- Worked on test for app. 
 
-Week 2: 
+Week 3: 
 
 (1/25/16)- Worked on converting all workout pages into clean scrollables. 
  
-Week 1: 
+Week 2: 
 
 (1/21/16)- Worked on getting the app in relative layout so that it would fit all device screens appropriately. 
  
-(1/18/16)- Initial meeting with group. Mapped out short-term goals. Plan to work on interface issues. 
+(1/18/16)- Mapped out short-term goals. Plan to work on interface issues. 
 
+Week 1:
+
+(1/11/16) - Initial group meeting. 
  
 --------------------
 Week 13:
