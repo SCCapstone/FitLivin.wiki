@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 5: 
+
+(2/8/16)- Created Goal page. Worked on layout of max and goal pages.
+
 Week 4: 
 
 (2/1/16)- Added unit and behavior testing.
