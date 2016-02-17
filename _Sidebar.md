@@ -57,7 +57,7 @@
  * [Profile Page] (Profile Page)
  * [Points Page] (Points Page)
  * [Max Page] (Max Page)
- * [Fitness Program] (Fitness Program)
+ * [Fitness Program Page] (Fitness Program Page)
  * [Nutrition Calculator] (Nutrition Calculator)
  * [BMI Calculator] (BMI Calculator)
  * [Track Progress] (Track Progress)
