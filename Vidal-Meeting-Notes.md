@@ -1,6 +1,6 @@
 ### Feb 17
 
-Progress has been made.
+Progress has been made. Good demo.
 
 For next meeting:
 
