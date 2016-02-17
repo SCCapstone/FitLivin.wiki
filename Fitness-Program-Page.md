@@ -1,1 +1,1 @@
-https://github.com/SCCapstone/FitLivin/issues/28
+https://github.com/SCCapstone/FitLivin/issues/27
