@@ -51,7 +51,7 @@
  *[Beta Release] (Beta Release)
 
 ### Release Candidate 1
- *[Release Candidate 1] (Release Candidate 1]
+ *[Release Candidate 1] (Release Candidate 1)
 
 ### Quality Assurance
  *[Quality Assurance] (Quality Assurance)
