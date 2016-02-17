@@ -49,6 +49,13 @@
 
 ### Beta Release
  *[Beta Release] (Beta Release)
+ *[Profile Page] (Profile Page)
+ *[Points Page] (Points Page)
+ *[Max Page] (Max Page)
+ *[Fitness Program] (Fitness Program)
+ *[Nutrition Calculator] (Nutrition Calculator)
+ *[BMI Calculator] (BMI Calculator)
+ *[Track Progress] (Track Progress)
 
 ### Release Candidate 1
  *[Release Candidate 1] (Release Candidate 1)
