@@ -60,7 +60,7 @@
  * [Fitness Program Page] (Fitness Program Page)
  * [Nutrition Calculator] (Nutrition Calculator)
  * [BMI Calculator] (BMI Calculator)
- * [Track Progress] (Track Progress)
+ * [Track Progress Page] (Track Progress Page)
 
 ### Release Candidate 1
 
