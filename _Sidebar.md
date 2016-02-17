@@ -47,3 +47,19 @@
 ### Testing
  * [Testing] (Testing)
 
+### Beta Release
+ *[Beta Release] (Beta Release)
+
+### Release Candidate 1
+ *[Release Candidate 1] (Release Candidate 1]
+
+### Quality Assurance
+ *[Quality Assurance] (Quality Assurance)
+
+### 1.0 Release
+ *[1.0 Release] (1.0 Release)
+
+### Website and Video
+ *[Website and Video] (Website and Video)
+
+
