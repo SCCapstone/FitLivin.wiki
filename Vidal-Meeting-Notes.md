@@ -1,3 +1,12 @@
+### Feb 17
+
+Progress has been made.
+
+For next meeting:
+
+* Beta demo. One app, all integrated.
+
+
 ### Feb 4
 
 Have a behavioral test.
