@@ -1,5 +1,11 @@
 # Semester 2:
 
+Week 6: 
+
+(2/17/16)- Added audio to strength training and weight loss image buttons. 
+
+(2/16/16)- Added audio to bodybuilding image buttons.
+
 Week 5: 
 
 (2/12/16)- Recorded fitfacts. 
