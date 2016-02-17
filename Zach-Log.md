@@ -1,5 +1,12 @@
 # Semester 2 - CSCE 492
 
+## Week 6: 2/15/16
+
+I'm working on pointing the stopwatch button to the stopwatch. I'm having some issues with this because its going from
+a fragment page to an activity.
+
+I'm working on more behavioral testing and going along fixing layout issues with pages as I create the tests. 
+
 ## Week 5: 2/8/16
 
 Fixed layout on StopWatch. Fixed the "start, stop, and reset" functionality using Chronometer. 
