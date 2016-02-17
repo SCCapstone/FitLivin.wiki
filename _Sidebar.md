@@ -27,6 +27,7 @@
 * [Main-Screen Design] (Main-Screen Design)
 
 ### Design
+
 * [Intro Screen] (Intro Screen)
 * [Sign In Screen] (Sign in Screen)
 * [Sign Up Screen] (Sign Up Screen)
@@ -39,34 +40,42 @@
 * [Points] (Points)
 
 ### Functional Requirements
+
 * [Functional Requirements] (Functional Requirements)
 
 ### Architecture
+
  * [Architecture] (Architecture)
 
 ### Testing
+
  * [Testing] (Testing)
 
 ### Beta Release
- *[Beta Release] (Beta Release)
- *[Profile Page] (Profile Page)
- *[Points Page] (Points Page)
- *[Max Page] (Max Page)
- *[Fitness Program] (Fitness Program)
- *[Nutrition Calculator] (Nutrition Calculator)
- *[BMI Calculator] (BMI Calculator)
- *[Track Progress] (Track Progress)
+
+ * [Beta Release] (Beta Release)
+ * [Profile Page] (Profile Page)
+ * [Points Page] (Points Page)
+ * [Max Page] (Max Page)
+ * [Fitness Program] (Fitness Program)
+ * [Nutrition Calculator] (Nutrition Calculator)
+ * [BMI Calculator] (BMI Calculator)
+ * [Track Progress] (Track Progress)
 
 ### Release Candidate 1
+
  *[Release Candidate 1] (Release Candidate 1)
 
 ### Quality Assurance
+
  *[Quality Assurance] (Quality Assurance)
 
 ### 1.0 Release
+
  *[1.0 Release] (1.0 Release)
 
 ### Website and Video
+
  *[Website and Video] (Website and Video)
 
 
