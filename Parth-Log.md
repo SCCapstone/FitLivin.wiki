@@ -7,3 +7,7 @@
  Worked on getting the right data on the profile page by setting up queries from parse. It now reflects the latest data entered. 
 ### Week 4: 02/01/16
  Worked on graph and displaying data below it by querying data from parse and displaying it on the graph. Still work to do on the ui. 
+### Week 5: 02/08/16
+ Continued work on the graph. Added new features to graph. Added an edit profile page to the profile if in case one decides to change their profile. 
+### Week 6: 02/15/16
+ Added new features to the graph. Improved design on the labels. Made the graph stable. It no longer crashes.
