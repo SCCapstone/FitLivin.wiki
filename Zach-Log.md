@@ -2,8 +2,9 @@
 
 ## Week 6: 2/15/16
 
-I'm working on pointing the stopwatch button to the stopwatch. I'm having some issues with this because its going from
-a fragment page to an activity.
+Stopwatch is completed and all buttons work. 
+
+Edited "edit profile" and "profile" pages
 
 I'm working on more behavioral testing and going along fixing layout issues with pages as I create the tests. 
 
