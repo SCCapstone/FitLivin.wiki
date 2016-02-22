@@ -1,5 +1,13 @@
 # Semester 2 - CSCE 492
 
+## Week 7: 2/22/16
+
+Added "workout complete" buttons with functionality
+
+Working on dialog box on workout days
+
+
+
 ## Week 6: 2/15/16
 
 Stopwatch is completed and all buttons work. 
