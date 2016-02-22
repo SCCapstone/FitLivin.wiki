@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 6: 
+
+(2/15/16)- Tested goal and Max pages.Added dialog builder and listeners to enhance the user experience. Added audio for user goals.
+
 Week 5: 
 
 (2/8/16)- Created Goal page. Worked on layout of max and goal pages.
