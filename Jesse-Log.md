@@ -1,3 +1,5 @@
+WEEK 22 2/22/16:I went through each body building day and changed the order of the heading image and then text so that it matched up with the order that we wanted them to be in. I cleaned up the code for those pages and made sure everything was in the right place and labeled how we want it
+
 WEEK 21 2/15/16: This week we worked a lot on the testing to be sure we didnt have too many mistakes for the beta, we also tried to come up with some new eye candy to make the app better and we tried to clean up some of the visuals behind the app as a whole
 
 WEEK 20 2/8/16: This week i changed the background to all 15 of the different workout pages to look better with the images as apposed to the login screen background and then i went through to every image in every workout page and made them clickable buttons so that we can add audio tutorials to each different workout that the user is to perform
