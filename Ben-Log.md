@@ -1,7 +1,7 @@
 # Semester 2:
 Week 7: 
 
-(2/24/16)- Helped place all workout programs in a universal interface layout. Modified Strength days to match Weight Loss and bodybuilding layout. 
+(2/24/16)- Helped place all workout programs in a universal interface layout. Modified Strength days to match Weight Loss and bodybuilding layout. Debugged weight loss pages. 
 
 Week 6: 
 
