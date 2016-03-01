@@ -2,7 +2,7 @@
 
 Week 8: 
 
-(2/29/16)- Final touches on bodybuilding workout program layout and fixed the workout program page to be evenly spaced out. 
+(2/29/16)- Final touches on bodybuilding workout program layout and fixed the workout program page to be evenly spaced out. Worked on error handling for goals page. 
 
 Week 7: 
 
