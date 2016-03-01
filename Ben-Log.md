@@ -1,4 +1,9 @@
 # Semester 2:
+
+Week 8: 
+
+(2/29/16)- Final touches on bodybuilding workout program layout and fixed the workout program page to be evenly spaced out. 
+
 Week 7: 
 
 (2/24/16)- Helped place all workout programs in a universal interface layout. Modified Strength days to match Weight Loss and bodybuilding layout. Debugged weight loss pages. 
