@@ -1,4 +1,7 @@
 # Semester 2:
+Week 7: 
+
+(2/22/16)- Worked on complete workout buttons. Added
 
 Week 6: 
 
