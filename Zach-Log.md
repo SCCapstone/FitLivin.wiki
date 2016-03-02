@@ -1,5 +1,11 @@
 # Semester 2 - CSCE 492
 
+## Week 8: 2/29/16
+
+Worked on issues with dialog box.
+
+Getting application ready for our Beta release
+
 ## Week 7: 2/22/16
 
 Added "workout complete" buttons with functionality
@@ -18,7 +24,7 @@ I'm working on more behavioral testing and going along fixing layout issues with
 
 ## Week 5: 2/8/16
 
-Fixed layout on StopWatch. Fixed the "start, stop, and reset" functionality using Chronometer. 
+Fixed layout on Stopwatch. Fixed the "start, stop, and reset" functionality using Chronometer. 
 
 Looking into more ideas for the application
 
