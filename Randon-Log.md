@@ -1,7 +1,7 @@
 # Semester 2:
 Week 7: 
 
-(2/22/16)- Worked on complete workout buttons. Added
+(2/22/16)- Worked on complete workout buttons. Adjusted a few layouts for better user experience.
 
 Week 6: 
 
