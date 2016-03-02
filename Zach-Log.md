@@ -4,6 +4,10 @@
 
 Worked on issues with dialog box.
 
+Added points for workout complete
+
+Fixing issues with the layouts
+
 Getting application ready for our Beta release
 
 ## Week 7: 2/22/16
