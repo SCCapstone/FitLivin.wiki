@@ -1,3 +1,5 @@
+WEEK 23 2/29/16:This week I went through all the workout pages and made them all universal so they were in the same style and format with the same style of coding scheme. I then went through and removed all the headers that we dont need because they will already be showing up at the top of the page using the drawer
+
 WEEK 22 2/22/16:I went through each body building day and changed the order of the heading image and then text so that it matched up with the order that we wanted them to be in. I cleaned up the code for those pages and made sure everything was in the right place and labeled how we want it
 
 WEEK 21 2/15/16: This week we worked a lot on the testing to be sure we didnt have too many mistakes for the beta, we also tried to come up with some new eye candy to make the app better and we tried to clean up some of the visuals behind the app as a whole
