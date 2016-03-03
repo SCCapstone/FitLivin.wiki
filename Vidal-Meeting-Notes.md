@@ -1,3 +1,9 @@
+### March 3
+
+Demo: Beta functionality looks good.
+
+Start work on bugfixes and cleaning up the UI for RC1.
+
 ### Feb 17
 
 Progress has been made. Good demo.
