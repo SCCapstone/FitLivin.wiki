@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 9:
+
+(3/2/16)- Reformatted pages for cleaner interface and added back buttons to newer pages. 
+
 Week 8: 
 
 (2/29/16)- Final touches on bodybuilding workout program layout and fixed the workout program page to be evenly spaced out. Worked on error handling for goals page. 
