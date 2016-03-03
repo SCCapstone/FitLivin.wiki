@@ -6,6 +6,10 @@ Worked on issues with dialog box.
 
 Added points for workout complete
 
+Added funtionality for buttons
+
+Fixed some issues with the behavioral tests
+
 Fixing issues with the layouts
 
 Getting application ready for our Beta release
