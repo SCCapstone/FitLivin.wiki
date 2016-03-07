@@ -1,5 +1,11 @@
 # Semester 2 - CSCE 492
 
+## Week 9: 3/7/16
+
+Looking at other features to implement into our project for RC-1.
+
+Continuing Behavior and Unit Testing
+
 ## Week 8: 2/29/16
 
 Worked on issues with dialog box.
