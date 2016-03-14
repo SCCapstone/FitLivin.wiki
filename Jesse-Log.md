@@ -1,3 +1,5 @@
+WEEK 24 3/7/16: This week i did some research on backgrounds and different potential design ideas because i was away from my computer over spring break so this was all i was able to do
+
 WEEK 23 2/29/16:This week I went through all the workout pages and made them all universal so they were in the same style and format with the same style of coding scheme. I then went through and removed all the headers that we dont need because they will already be showing up at the top of the page using the drawer
 
 WEEK 22 2/22/16:I went through each body building day and changed the order of the heading image and then text so that it matched up with the order that we wanted them to be in. I cleaned up the code for those pages and made sure everything was in the right place and labeled how we want it
