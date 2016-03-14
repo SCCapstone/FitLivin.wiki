@@ -1,6 +1,10 @@
 # Semester 2 - CSCE 492
 
+## Week 10: 3/14/16
+
 ## Week 9: 3/7/16
+
+Worked on issues given to us my Dr. Vidal
 
 Looking at other features to implement into our project for RC-1.
 
