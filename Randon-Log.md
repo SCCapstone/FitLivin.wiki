@@ -1,4 +1,12 @@
 # Semester 2:
+
+Week 9: 
+
+(3/7/16)- Worked on layouts. Added leader board to points page. Made points page the home page. 
+
+Week 8: 
+
+(2/29/16)- Worked on layouts. Fixed bugs on goals page.
 Week 7: 
 
 (2/22/16)- Worked on complete workout buttons. Adjusted a few layouts for better user experience.
