@@ -4,7 +4,7 @@
 
 ## Week 9: 3/7/16
 
-Worked on issues given to us my Dr. Vidal
+Worked on issues given to us by Dr. Vidal
 
 Looking at other features to implement into our project for RC-1.
 
