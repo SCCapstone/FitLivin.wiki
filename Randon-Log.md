@@ -7,6 +7,7 @@ Week 9:
 Week 8: 
 
 (2/29/16)- Worked on layouts. Fixed bugs on goals page.
+
 Week 7: 
 
 (2/22/16)- Worked on complete workout buttons. Adjusted a few layouts for better user experience.
