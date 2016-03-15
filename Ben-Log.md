@@ -1,5 +1,13 @@
 # Semester 2:
 
+Week 11: 
+
+(3/14/16)- Added to unit testing for the entire nutrition calculator. 
+
+Week 10: 
+
+I did not work on the project while on spring break vacation. 
+
 Week 9:
 
 (3/2/16)- Reformatted pages for cleaner interface and added back buttons to newer pages. 
