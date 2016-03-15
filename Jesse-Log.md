@@ -1,3 +1,5 @@
+WEEK 25 3/14/16: This week i dealt with all the back buttons that we no longer needed i also fixed any layout issued we had by making sure everything was in the proper order and placed in the correct location on the screen and added any how to buttons needed
+
 WEEK 24 3/7/16: This week i did some research on backgrounds and different potential design ideas because i was away from my computer over spring break so this was all i was able to do
 
 WEEK 23 2/29/16:This week I went through all the workout pages and made them all universal so they were in the same style and format with the same style of coding scheme. I then went through and removed all the headers that we dont need because they will already be showing up at the top of the page using the drawer
