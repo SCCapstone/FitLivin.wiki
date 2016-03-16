@@ -13,3 +13,5 @@
  Added new features to the graph. Improved design on the labels. Made the graph stable. It no longer crashes. Added pointer fields to all the entities in the database to track how connect the data created to the user.
 ### Week 7: 02/22/16
  Added all maxes to the graph. Added circular image view to the app for the profile pictures. Camera to be implemented next week. 
+### Week 8: 02/29/16
+ Researched on camera. Added a button to launch a the app's own camera with surface view. Added some more eye candy to the graph with implementing a spinner.
