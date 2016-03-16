@@ -4,6 +4,8 @@
 
 Switched the qwerty keyboard to the phone keypad on the necessary pages
 
+Properly removed the back button
+
 ## Week 9: 3/7/16
 
 Worked on issues given to us by Dr. Vidal
