@@ -2,6 +2,8 @@
 
 Week 11: 
 
+(3/16/16)- Minimal organization with workout completion buttons. 
+
 (3/14/16)- Added to unit testing for the entire nutrition calculator. 
 
 Week 10: 
