@@ -1,5 +1,7 @@
 # Semester 2 - CSCE 492
 
+## Week 11: 3/21/16
+
 ## Week 10: 3/14/16
 
 Switched the qwerty keyboard to the phone keypad on the necessary pages
@@ -7,6 +9,8 @@ Switched the qwerty keyboard to the phone keypad on the necessary pages
 Properly removed the back button
 
 Edited behavior tests
+
+Added how to buttons with functionality
 
 ## Week 9: 3/7/16
 
