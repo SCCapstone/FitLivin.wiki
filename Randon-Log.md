@@ -1,4 +1,7 @@
 # Semester 2:
+Week 10: 
+
+(3/14/16)- Added a few testing methods. Worked on fixing issues from client. Changed layout to a better color.
 
 Week 9: 
 
