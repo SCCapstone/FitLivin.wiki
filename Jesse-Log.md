@@ -1,3 +1,5 @@
+WEEK 26 3/21/16: This week i worked with some different testing and i discussed a few different home screen and layout ideas with the group.
+
 WEEK 25 3/14/16: This week i dealt with all the back buttons that we no longer needed i also fixed any layout issued we had by making sure everything was in the proper order and placed in the correct location on the screen and added any how to buttons needed
 
 WEEK 24 3/7/16: This week i did some research on backgrounds and different potential design ideas because i was away from my computer over spring break so this was all i was able to do
