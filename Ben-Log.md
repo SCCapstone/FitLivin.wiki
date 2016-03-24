@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 12: 
+
+(3/23/16)- Went through emulator and did some manual testing to see that all fitfacts lined up with imagebuttons and that buttons were in the correct place. 
+
 Week 11: 
 
 (3/16/16)- Minimal organization with workout completion buttons. 
