@@ -2,6 +2,10 @@
 
 ## Week 11: 3/21/16
 
+Worked on more Behavioral testing. 
+
+Spoke with group and getting application ready for RC1
+
 ## Week 10: 3/14/16
 
 Switched the qwerty keyboard to the phone keypad on the necessary pages
