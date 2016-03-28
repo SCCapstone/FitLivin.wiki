@@ -1,4 +1,9 @@
 # Semester 2:
+
+Week 11:
+
+(3/21/16)- Worked on implementing logo to display navigation drawer. Added button click recognition
+
 Week 10: 
 
 (3/14/16)- Added a few testing methods. Worked on fixing issues from client. Changed layout to a better color.
