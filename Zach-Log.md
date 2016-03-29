@@ -1,5 +1,9 @@
 # Semester 2 - CSCE 492
 
+## Week 12: 3/28/16
+
+Improved color scheme of application
+
 ## Week 11: 3/21/16
 
 Worked on more Behavioral testing. 
