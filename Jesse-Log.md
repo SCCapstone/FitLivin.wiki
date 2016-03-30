@@ -1,3 +1,5 @@
+WEEK 27 3/28/16: This week i cleaned up the appearance of the app as a whole and made sure everything was working correctly. I centered and cleaned up the Max and Goals pages as was requested in the meeting last week. 
+
 WEEK 26 3/21/16: This week i worked with some different testing and i discussed a few different home screen and layout ideas with the group. I also just ran some tests myself making sure the app ran smoothly, every button worked as intended, the profile pages updated accordingly, and everything else ran smoothly 
 
 WEEK 25 3/14/16: This week i dealt with all the back buttons that we no longer needed i also fixed any layout issued we had by making sure everything was in the proper order and placed in the correct location on the screen and added any how to buttons needed
