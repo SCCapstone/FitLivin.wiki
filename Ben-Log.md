@@ -1,5 +1,8 @@
 # Semester 2:
 
+Week 13:
+(3/30/16)- Gameplanned color scheme for app and made very minor aesthetic changes to add consistency to page colors. 
+
 Week 12: 
 
 (3/23/16)- Went through emulator and did some manual testing to see that all fitfacts lined up with imagebuttons and that buttons were in the correct place. 
