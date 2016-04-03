@@ -1,6 +1,13 @@
 # Semester 2:
 
+
+Week 14:
+
+(4/3/16)- Minor recoloring and realignment modifications to prepare for launch. 
+
+
 Week 13:
+
 (3/30/16)- Gameplanned color scheme for app and made very minor aesthetic changes to add consistency to page colors. 
 
 Week 12: 
