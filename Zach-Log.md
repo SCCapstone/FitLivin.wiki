@@ -4,6 +4,12 @@
 
 Improved color scheme of application
 
+More behavior testing 
+
+Fixing remaining layout issues
+
+Troubleshooting project for RC1
+
 ## Week 11: 3/21/16
 
 Worked on more Behavioral testing. 
