@@ -1,4 +1,7 @@
 # Semester 2:
+Week 12:
+
+(3/28/16)- Went through app and fixed any layout issues. Worked on color scheme. Worked on behavioral testing.
 
 Week 11:
 
