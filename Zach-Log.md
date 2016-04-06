@@ -1,5 +1,13 @@
 # Semester 2 - CSCE 492
 
+## Week 13: 4/5/16
+
+Released RC1
+
+Preformed quality assurance milestone for Fitness Evolution
+
+Looking at issues created for us by another team
+
 ## Week 12: 3/28/16
 
 Improved color scheme of application
