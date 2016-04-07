@@ -1,4 +1,9 @@
 # Semester 2:
+
+Week 13:
+
+(4/4/16)- Fixed back button issue for app closing. Worked on action bar and layout.
+
 Week 12:
 
 (3/28/16)- Went through app and fixed any layout issues. Worked on color scheme. Worked on behavioral testing.
