@@ -1,3 +1,7 @@
+### April 7
+
+RC1 functionality is there. Needs some work on UI design: use same fonts, stick to one color on all popups.
+
 ### March 3
 
 Demo: Beta functionality looks good.
