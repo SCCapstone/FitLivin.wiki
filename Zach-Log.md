@@ -8,6 +8,8 @@ Preformed quality assurance milestone for Fitness Evolution
 
 Looking at issues created for us by another team
 
+Dealing with design and layout issues
+
 ## Week 12: 3/28/16
 
 Improved color scheme of application
