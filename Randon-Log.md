@@ -2,7 +2,7 @@
 
 Week 13:
 
-(4/4/16)- Fixed back button issue for app closing. Worked on action bar and layout.
+(4/4/16)- Fixed back button issue for app closing. Worked on action bar and layout. Fixed and closed a couple issues relating to dialog builder. Fixed issue with app going back to home screen once logged off by clicking back twice.
 
 Week 12:
 
