@@ -1,5 +1,15 @@
 # Semester 2 - CSCE 492
 
+## Week 14: 4/11/16
+
+Fixed more layout issues and font colors
+
+Found more bugs for Fitness Evolution
+
+Beginning on website and video with group
+
+Fixed how to button crash and redesigning the how to pages
+
 ## Week 13: 4/5/16
 
 Released RC1
