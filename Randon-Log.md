@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 14:
+
+(4/11/16)- Added some behavioral test. Changed some colors in the layout. Also, changed specific text for the app to a specific size.
+
 Week 13:
 
 (4/4/16)- Fixed back button issue for app closing. Worked on action bar and layout. Fixed and closed a couple issues relating to dialog builder. Fixed issue with app going back to home screen once logged off by clicking back twice.
