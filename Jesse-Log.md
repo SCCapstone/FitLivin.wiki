@@ -1,3 +1,7 @@
+WEEK 30 4/18/16:This week we made out website and our video for the FitLivin app and also tried to catch any remaining bugs before being done with the app
+
+WEEK 29 4/11/16:This week i continued to test the FitnessEvolution app, but couldnt find any bugs that werent already stated. We also decided to revamp the color scheme of the app and the general look to the user and i made these changes this week. 
+
 WEEK 28 4/4/16: This week i played around with the FitnessEvolution app on the emulator and i havent found any issues with it yet, but i will continue to try out the app and see if anything goes wrong for me. I also changed the color scheme of the whole app to a different style
 
 WEEK 27 3/28/16: I changed the whole color scheme for the app. I also changed the 5 workout days to different colors for each day to show progress as you go from day 1 to day 5 as you go through the workouts. This week i cleaned up the appearance of the app as a whole and made sure everything was working correctly. I centered and cleaned up the Max and Goals pages as was requested in the meeting last week. 
