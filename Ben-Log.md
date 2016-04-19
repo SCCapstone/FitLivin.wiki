@@ -1,5 +1,16 @@
 # Semester 2:
 
+Week 17: 
+
+(4/19/16)- Recorded demo video and uploaded it to youtube. Embedded link in site and came up with description for potential users. 
+
+Week 16:
+
+(4/14/16)- Went over plans for demo and tested for any underlying user issues. 
+
+Week 15: 
+
+(4/9/16)- Decided on final color scheme with group. 
 
 Week 14:
 
