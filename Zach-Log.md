@@ -1,6 +1,6 @@
 # Semester 2 - CSCE 492
 
-## Week 15: 418/16
+## Week 15: 4/18/16
 
 Got into a car wreck and have not been able to do much since last week.
 
