@@ -1,5 +1,5 @@
 Sarah Matthews
-
+![](https://cloud.githubusercontent.com/assets/13972009/14627527/3f539478-05c3-11e6-86d3-f381f45ee553.jpg)
 ![](https://cloud.githubusercontent.com/assets/13972009/9778078/ad11d5bc-5739-11e5-9b7a-8eda0cebd6cb.png)
 
 Seventeen year old Sarah who has plenty of friends is a very athletic and social person. Sarah goes on jogs and walks every morning. She also plays soccer, swims, and is a lifeguard, so she clearly likes to stay in shape. Lately she has wanted to do a little bit more than just walking and running and wants to learn a little bit about light weight training along with her daily cardio exercises. Although she is very active, she has never really researched her BMI and doesn’t know where she stands. She would love to learn this information and store it to keep track of her progress as she begins training in the gym. However, she wouldn’t want anyone else to be able to view this very personal information seeing as she is, like most girls her age, very private about her weight. GOALS: Sarah wants to be able to keep up with her workouts and stay in shape. She also wants to be able to know when and what workouts to do during the week. She would also like her own custom user account, so she can input her weight and not have to worry about anyone seeing it.
