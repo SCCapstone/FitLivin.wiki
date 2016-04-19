@@ -1,5 +1,9 @@
 # Semester 2 - CSCE 492
 
+## Week 15: 418/16
+
+Got into a car wreck and have not been able to do much since last week.
+
 ## Week 14: 4/11/16
 
 Fixed more layout issues and font colors
