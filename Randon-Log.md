@@ -1,4 +1,7 @@
 # Semester 2:
+Week 15:
+
+(4/18/16)- Ran some test for the app. Worked on video and website.
 
 Week 14:
 
