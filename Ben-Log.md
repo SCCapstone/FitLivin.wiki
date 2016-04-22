@@ -2,6 +2,8 @@
 
 Week 17: 
 
+(4/21/16)- Documented bodybuilding pages. 
+
 (4/19/16)- Recorded demo video and uploaded it to youtube. Embedded link in site and came up with description for potential users. 
 
 Week 16:
