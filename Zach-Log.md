@@ -4,6 +4,12 @@
 
 Got into a car wreck and have not been able to do much since last week.
 
+Fixed some issues with the dialog box
+
+Commented code
+
+Testing app to see if there are any final bugs
+
 ## Week 14: 4/11/16
 
 Fixed more layout issues and font colors
@@ -64,7 +70,7 @@ Worked on issues with dialog box.
 
 Added points for workout complete
 
-Added funtionality for buttons
+Added functionality for buttons
 
 Fixed some issues with the behavioral tests
 
