@@ -1,3 +1,11 @@
-For our unit testing we chose to incorporate junit4.12 to run tests on our application. We tested to make sure that our user's username matched up after signup. We also tested the math behind our nutrition and BMI calculators. We made sure that the numbers expected from a dummy profile matched what the BMI rating and nutrition recommendations should be. Our tests matched the expected values, thus we are confident on the current state of our project. We will continue to test these aspects as we add on to the application to see if any further modifications inhibit these functions for the user. These Application Tests will be highly useful and save us time going forward with development. The tests are located in the 'ApplicationTest.java' class. We debug each specific test that we want to run. 
+For our unit testing we chose to incorporate junit4.12 to run tests on our application. The tests are located in the 'UnitTest.java' class. We run each test by right clicking each test case and clicking debug. We can also run all of the test at once by right clicking the top of the page and clicking debug.
 
-For our Behavioral test, we are using Espresso 2.0. The behavioral test are located at BehaviorTest.java
+Location of UnitTest:
+FitLivin\app\src\test\java\edu\sc\FitLivin\UnitTest.java
+
+
+
+For our Behavioral test, we are using Espresso 2.0. The behavioral test are located in the BehaviorTest.java class. We run each test by right clicking each test case and clicking debug. The emulator should fire up and run the test. We can also run all of the test at once by right clicking the top of the page and clicking debug.
+
+Location of Behavior Test:
+FitLivin\app\src\androidTest\java\edu\sc\FitLivin\BehaviorTest.java
