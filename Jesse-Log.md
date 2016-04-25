@@ -1,3 +1,5 @@
+WEEK 31 4/25/16: I did all my team ratings, completed the survey, and finished cleaning up and commenting the code and did one last test of everything to make sure it was all working correctly 
+
 WEEK 30 4/18/16:This week we made out website and our video for the FitLivin app and also tried to catch any remaining bugs before being done with the app and then i went through and commented and cleaned up some code
 
 WEEK 29 4/11/16:This week i continued to test the FitnessEvolution app, but couldnt find any bugs that werent already stated. We also decided to revamp the color scheme of the app and the general look to the user and i made these changes this week. 
