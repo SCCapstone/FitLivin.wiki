@@ -1,4 +1,9 @@
 # Semester 2:
+
+Week 16:
+
+(4/25/16)- Ran some test for the app and added some comments. Prepared app for submission.
+
 Week 15:
 
 (4/18/16)- Ran some test for the app. Worked on video and website.
