@@ -27,4 +27,8 @@
  Fixed the order in which the graph was pulling data.Took care of the issues regarding the gradle as it had over lapping dependencies. Made sure app exits when no internet connection available.
 ### Week 14: 04/11/16
  Took care of the issues opened by users and cleaned up code wherever needed. Test the app thoroughly on the phone.
+### Week 15: 04/18/16
+ Fixed the issue relating the internet as the app kept crashing when opened without the internet. Closed a couple issues and commented the code.
+
+
 
