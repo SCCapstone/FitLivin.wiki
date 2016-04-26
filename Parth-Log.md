@@ -25,4 +25,6 @@
  Made fixes on the points page. Completely removed the old camera as it was not working and added a better camera that uses flash, autofocus, tap on focus, flash and saves the picture online and local storage as well upon taking a picture.
 ### Week 13: 04/04/16
  Fixed the order in which the graph was pulling data.Took care of the issues regarding the gradle as it had over lapping dependencies. Made sure app exits when no internet connection available.
+### Week 14: 04/11/16
+ Took care of the issues opened by users and cleaned up code wherever needed. Test the app thoroughly on the phone.
 
