@@ -1,5 +1,13 @@
 # Semester 2 - CSCE 492
 
+## Week 16: 4/25/16
+
+Fixed comments so they were all formatted the same across all pages. 
+
+Tested the app again for bugs
+
+Released the final 1.0 project
+
 ## Week 15: 4/18/16
 
 Got into a car wreck and have not been able to do much since last week.
