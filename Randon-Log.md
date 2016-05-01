@@ -1,5 +1,9 @@
 # Semester 2:
 
+Week 17:
+
+(5/2/16)- Prepared for app demonstration with group.
+
 Week 16:
 
 (4/25/16)- Ran some test for the app and added some comments. Prepared app for submission.
