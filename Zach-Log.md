@@ -1,5 +1,9 @@
 # Semester 2 - CSCE 492
 
+## Week 17: 5/2/16
+
+Spoke with team about presentation of project
+
 ## Week 16: 4/25/16
 
 Fixed comments so they were all formatted the same across all pages. 
